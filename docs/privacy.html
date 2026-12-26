@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — RowSweep</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="index.html">Row<span>Sweep</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="refund.html">Refunds</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <article class="doc-card">
+      <h1>Privacy Policy for RowSweep</h1>
+      <div class="meta">Effective Date: December 24, 2026</div>
+      <p>RowSweep is built with a privacy-first, local-only architecture. We do not operate a backend database for your browsing data or extracted spreadsheets.</p>
+      <h2>1. Data Collection &amp; Processing</h2>
+      <ul>
+        <li>RowSweep processes webpage DOM content exclusively inside your local Chrome browser when you click the extension icon.</li>
+        <li>RowSweep does <strong>not</strong> collect, transmit, sell, or store any webpage contents, browsing history, cookies, or exported files on external servers.</li>
+        <li>Your Pro license key (if activated) is stored locally via <code>chrome.storage.local</code>. Offline keys (<code>RS1.</code>) verify locally via WebCrypto ECDSA P-256; Creem checkout license keys perform a one-time activation check against Creem's public client license endpoint (sending only the license key and generic app label, never your browsing data).</li>
+      </ul>
+      <h2>2. Permissions Used</h2>
+      <ul>
+        <li><code>activeTab</code> &amp; <code>scripting</code>: Used only when you click the extension icon to scan the active page and render highlight/picker overlays.</li>
+        <li><code>storage</code>: Used solely to persist your offline license key and temporary same-page picker selection locally.</li>
+      </ul>
+      <h2>3. Payments</h2>
+      <p>Pro license purchases are processed by our third-party Merchant of Record (e.g., Creem.io). RowSweep never sees, accesses, or stores your payment card details.</p>
+      <h2>4. Contact</h2>
+      <p>For privacy inquiries or support, please email <a href="mailto:zq15189325783@gmail.com">zq15189325783@gmail.com</a>.</p>
+    </article>
+  </main>
+  <footer>
+    <div class="container">
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="refund.html">Refund Policy</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — ClipSweep</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="index.html">Clip<span>Sweep</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="refund.html">Refunds</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <article class="doc-card">
+      <h1>Privacy Policy for ClipSweep</h1>
+      <div class="meta">Effective Date: December 26, 2026</div>
+      <p>ClipSweep is engineered with a strict local-first, zero-backend architecture. We do not operate servers that collect, parse, or store your webpages, Markdown notes, or downloaded media assets.</p>
+      <h2>1. Data Collection &amp; Local Processing</h2>
+      <ul>
+        <li>All HTML-to-Markdown conversion, SVG serialization, Canvas WebP-to-PNG transcoding, and ZIP archive assembly run <strong>100% locally</strong> inside your browser when you invoke the extension.</li>
+        <li>ClipSweep does <strong>not</strong> collect, transmit, sell, or log your browsing history, page content, cookies, or exported archives.</li>
+        <li>Your Pro license key (if activated) is stored locally in <code>chrome.storage.local</code>. Offline keys (<code>CS1.*</code>) verify locally using WebCrypto ECDSA P-256 without network requests; Creem checkout license keys perform a one-time activation request to Creem's client license endpoint (transmitting only the license key and generic product instance name, never browsing data).</li>
+      </ul>
+      <h2>2. Permissions Used</h2>
+      <ul>
+        <li><code>activeTab</code> &amp; <code>scripting</code>: Used strictly when you click the ClipSweep toolbar icon to extract Markdown and visual assets from the active page or display the multi-block picker overlay.</li>
+        <li><code>storage</code>: Used solely to persist your Pro activation status and temporary same-page block picker selections locally.</li>
+        <li>Optional <code>tabs</code> &amp; host permissions: Requested at runtime <strong>only</strong> if a Pro user explicitly clicks "Multi-Tab Bundle" to merge open tabs in the current window into a local Markdown archive.</li>
+      </ul>
+      <h2>3. Payments</h2>
+      <p>Paid Pro upgrades are processed by our third-party Merchant of Record (e.g., Creem.io). ClipSweep never accesses or stores your payment card details.</p>
+      <h2>4. Contact</h2>
+      <p>For privacy questions or support, please contact <a href="mailto:zq15189325783@gmail.com">zq15189325783@gmail.com</a>.</p>
+    </article>
+  </main>
+  <footer>
+    <div class="container">
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="refund.html">Refund Policy</a>
+    </div>
+  </footer>
+</body>
+</html>
