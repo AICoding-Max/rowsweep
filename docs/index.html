@@ -3,44 +3,214 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RowSweep — Local Web Card List &amp; Table to CSV, Excel &amp; Markdown</title>
+  <title>RowSweep &amp; Sweep Suite — 100% Local Chrome/Edge Extensions &amp; AI MCP Tools</title>
+  <meta name="description" content="Local-first Manifest V3 browser extensions and zero-dependency AI MCP tools: RowSweep, ClipSweep, ChatSweep, SnapSweep, StyleSweep, and Sweep MCP. Zero cloud uploads, one-time lifetime licenses.">
+  <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .brand-lockup { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+    .brand-lockup img { width: 32px; height: 32px; border-radius: 8px; display: block; }
+    .suite-banner {
+      background: linear-gradient(135deg, #070d1a 0%, #0f172a 55%, #06281e 100%);
+      color: #f8fafc;
+      border-radius: 18px;
+      padding: 36px 34px;
+      margin: 12px 0 36px;
+      border: 1px solid rgba(255,255,255,0.12);
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+    .suite-banner h2 { color: #fff; font-size: 26px; margin: 6px 0 8px; }
+    .suite-banner p { color: #cbd5e1; margin: 0; max-width: 600px; font-size: 15px; }
+    .suite-badge {
+      display: inline-block;
+      background: rgba(251, 191, 36, 0.16);
+      border: 1px solid rgba(251, 191, 36, 0.5);
+      color: #fcd34d;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.5px;
+    }
+    .suite-cta { text-align: right; flex-shrink: 0; }
+    .suite-cta .big-price { font-size: 34px; font-weight: 900; color: #fbbf24; line-height: 1.1; margin-bottom: 10px; }
+    .suite-cta .big-price span { font-size: 14px; color: #94a3b8; font-weight: 500; text-decoration: line-through; margin-right: 6px; }
+    .suite-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(295px, 1fr));
+      gap: 18px;
+    }
+    .tool-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .tool-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.07);
+    }
+    .tool-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+    .tool-chip {
+      display: inline-flex; align-items: center; gap: 7px;
+      font-size: 12px; font-weight: 800; padding: 3px 10px; border-radius: 999px;
+    }
+    .tool-links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+    .tool-links .btn { padding: 8px 14px; font-size: 13.5px; border-radius: 8px; }
+  </style>
 </head>
 <body>
   <header>
     <div class="container nav">
-      <a class="logo" href="index.html">Row<span>Sweep</span></a>
+      <a class="brand-lockup" href="index.html">
+        <img src="favicon.png" alt="Sweep Suite Logo">
+        <span class="logo">Row<span>Sweep</span> <small style="font-size:12px;font-weight:600;color:#64748b;">&amp; Sweep Suite</small></span>
+      </a>
       <nav class="nav-links">
-        <a href="#features">Features</a>
-        <a href="#pricing">Pricing</a>
+        <a href="#suite">All 6 Tools</a>
         <a href="clipsweep/index.html">ClipSweep</a>
-        <a href="snapsweep/index.html">SnapSweep</a>
         <a href="chatsweep/index.html">ChatSweep</a>
+        <a href="snapsweep/index.html">SnapSweep</a>
         <a href="stylesweep/index.html">StyleSweep</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="refund.html">Refunds</a>
-        <a href="terms.html">Terms</a>
+        <a href="mcp/index.html">MCP &amp; Skill</a>
+        <a href="#pricing">Pricing</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
-    <section class="hero">
-      <div class="pill">100% Local Processing · Manifest V3 · Zero Cloud Upload</div>
-      <h1>Turn Repeating Web Cards &amp; Tables into Clean Spreadsheets</h1>
+    <section class="hero" style="padding-bottom:24px;">
+      <div class="pill">Chrome &amp; Edge Verified · 100% Local Processing · Zero Cloud Upload · Launch Code: LAUNCH20 (20% OFF)</div>
+      <h1>The Local-First Web Data, Markdown &amp; AI Browser Suite</h1>
       <p class="lead">
-        RowSweep is a lightweight Chrome extension that detects modern card grids and HTML tables on any page,
-        lets you preview and filter columns, and exports clean CSV, Excel TSV, or Markdown directly on your device.
+        Five lightweight Manifest V3 browser extensions plus a zero-dependency AI Agent MCP Server—running <strong>100% locally</strong> on your machine with one-time lifetime licenses and zero recurring subscriptions.
       </p>
       <div class="cta-group">
-        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/cmdlbjhdohbnamihkakeofjcoajcpahl" target="_blank" rel="noopener noreferrer">Add to Chrome — Free</a>
-        <a class="btn btn-secondary" href="https://microsoftedge.microsoft.com/addons/detail/lnblcjfoimcbmajjjajichbnfjclaokb" target="_blank" rel="noopener noreferrer">Add to Edge — Free</a>
-        <a class="btn btn-secondary" href="https://www.creem.io/product/prod_7OxDYc93bfsaQf5l9AadbY" target="_blank" rel="noopener noreferrer">Get RowSweep Pro — $19</a>
+        <a class="btn btn-primary" style="background:#0f172a;border-color:#0f172a;" href="https://www.creem.io/product/prod_6sw3Ks7YMNd6xLkoSZPh1n" target="_blank" rel="noopener noreferrer">★ Get 5-in-1 Ultimate Suite — $49</a>
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/cmdlbjhdohbnamihkakeofjcoajcpahl" target="_blank" rel="noopener noreferrer">Install RowSweep on Chrome — Free</a>
+        <a class="btn btn-secondary" href="https://microsoftedge.microsoft.com/addons/detail/lnblcjfoimcbmajjjajichbnfjclaokb" target="_blank" rel="noopener noreferrer">Install on Edge — Free</a>
       </div>
     </section>
 
-    <section id="features" class="section">
-      <h2>Built for Speed, Privacy, and Clean Data</h2>
+    <div class="suite-banner">
+      <div>
+        <span class="suite-badge">★ 5-IN-1 ULTIMATE LIFETIME BUNDLE · SAVE $46</span>
+        <h2>Unlock All 5 Pro Browser Extensions + Sweep AI MCP Server</h2>
+        <p>Includes <strong>RowSweep Pro</strong>, <strong>ClipSweep Pro</strong>, <strong>ChatSweep Pro</strong>, <strong>SnapSweep Pro</strong>, <strong>StyleSweep Pro</strong>, and <strong>Sweep MCP</strong>. Pay once, own the entire suite forever (extra 20% OFF with code <strong>LAUNCH20</strong>).</p>
+      </div>
+      <div class="suite-cta">
+        <div class="big-price"><span>$95</span>$49 <small style="font-size:13px;color:#cbd5e1;font-weight:600;">lifetime</small></div>
+        <a class="btn btn-primary" style="background:#f59e0b;border-color:#f59e0b;color:#1c1202;font-weight:800;" href="https://www.creem.io/product/prod_6sw3Ks7YMNd6xLkoSZPh1n" target="_blank" rel="noopener noreferrer">Get Sweep Ultimate Suite →</a>
+      </div>
+    </div>
+
+    <section id="suite" class="section">
+      <h2>Explore All 6 Local-First Tools in the Sweep Ecosystem</h2>
+      <div class="suite-grid">
+        <div class="tool-card" style="border-color:#bfdbfe;">
+          <div>
+            <div class="tool-head">
+              <span class="tool-chip" style="background:#dbeafe;color:#1d4ed8;">1 · DATA &amp; SPREADSHEETS</span>
+              <strong style="font-size:14px;color:#15803d;">Free / $19 Pro</strong>
+            </div>
+            <h3>RowSweep</h3>
+            <p style="color:var(--muted);font-size:14px;">Detect modern e-commerce <code>div</code> card grids &amp; HTML tables, accumulate infinite-scroll pages with deduplication, and export clean UTF-8 CSV, Excel TSV, or Markdown.</p>
+          </div>
+          <div class="tool-links">
+            <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/cmdlbjhdohbnamihkakeofjcoajcpahl" target="_blank" rel="noopener noreferrer">Chrome Store</a>
+            <a class="btn btn-secondary" href="https://microsoftedge.microsoft.com/addons/detail/lnblcjfoimcbmajjjajichbnfjclaokb" target="_blank" rel="noopener noreferrer">Edge Store</a>
+            <a class="btn btn-secondary" href="#rowsweep-details">Details ↓</a>
+          </div>
+        </div>
+
+        <div class="tool-card" style="border-color:#a7f3d0;">
+          <div>
+            <div class="tool-head">
+              <span class="tool-chip" style="background:#d1fae5;color:#047857;">2 · MARKDOWN &amp; ASSETS</span>
+              <strong style="font-size:14px;color:#15803d;">Free / $19 Pro</strong>
+            </div>
+            <h3>ClipSweep</h3>
+            <p style="color:var(--muted);font-size:14px;">Archive webpages into clean LLM-ready Markdown + self-contained offline <code>./assets/</code> ZIP bundles (zero broken hotlinks in Obsidian), sniff SVGs, and batch-convert WebP to PNG.</p>
+          </div>
+          <div class="tool-links">
+            <a class="btn btn-primary" style="background:#059669;border-color:#059669;" href="clipsweep/index.html">Explore ClipSweep</a>
+            <a class="btn btn-secondary" href="https://chromewebstore.google.com/detail/cjdnakcbejmpjaleeaananfnknkjonba" target="_blank" rel="noopener noreferrer">Chrome Store</a>
+          </div>
+        </div>
+
+        <div class="tool-card" style="border-color:#ddd6fe;">
+          <div>
+            <div class="tool-head">
+              <span class="tool-chip" style="background:#ede9fe;color:#6d28d9;">3 · AI CHAT WORKFLOWS</span>
+              <strong style="font-size:14px;color:#15803d;">Free / $19 Pro</strong>
+            </div>
+            <h3>ChatSweep</h3>
+            <p style="color:var(--muted);font-size:14px;">Floating real-time Table of Contents for ChatGPT, Claude, Gemini &amp; DeepSeek, dynamic <code>/{{variable}}</code> slash prompts, and page-break-safe PDF &amp; 2x long PNG exports.</p>
+          </div>
+          <div class="tool-links">
+            <a class="btn btn-primary" style="background:#7c3aed;border-color:#7c3aed;" href="chatsweep/index.html">Explore ChatSweep</a>
+            <a class="btn btn-secondary" href="https://www.creem.io/product/prod_3Ki83T6eFs19nYlLlyjnjL" target="_blank" rel="noopener noreferrer">Buy Pro ($19)</a>
+          </div>
+        </div>
+
+        <div class="tool-card" style="border-color:#fbcfe8;">
+          <div>
+            <div class="tool-head">
+              <span class="tool-chip" style="background:#fce7f3;color:#be185d;">4 · SCREENSHOTS &amp; PRIVACY</span>
+              <strong style="font-size:14px;color:#15803d;">Free / $19 Pro</strong>
+            </div>
+            <h3>SnapSweep</h3>
+            <p style="color:var(--muted);font-size:14px;">Seamless full-page auto-scroll screenshots, 1-click automatic mosaic redaction of emails/phones/amounts/API keys, and 15 Apple frosted-glass 2x Retina mockup skins.</p>
+          </div>
+          <div class="tool-links">
+            <a class="btn btn-primary" style="background:#db2777;border-color:#db2777;" href="snapsweep/index.html">Explore SnapSweep</a>
+            <a class="btn btn-secondary" href="https://www.creem.io/product/prod_71ifK5C8ALPNv9IFvk6oUv" target="_blank" rel="noopener noreferrer">Buy Pro ($19)</a>
+          </div>
+        </div>
+
+        <div class="tool-card" style="border-color:#a5f3fc;">
+          <div>
+            <div class="tool-head">
+              <span class="tool-chip" style="background:#cffafe;color:#0e7490;">5 · CSS &amp; TAILWIND</span>
+              <strong style="font-size:14px;color:#15803d;">Free / $19 Pro</strong>
+            </div>
+            <h3>StyleSweep</h3>
+            <p style="color:var(--muted);font-size:14px;">60fps hover CSS &amp; typography inspector, 1-click standalone HTML+CSS or Tailwind component extraction, live style tweaker, and full-page color palette reports.</p>
+          </div>
+          <div class="tool-links">
+            <a class="btn btn-primary" style="background:#0891b2;border-color:#0891b2;" href="stylesweep/index.html">Explore StyleSweep</a>
+            <a class="btn btn-secondary" href="https://www.creem.io/product/prod_669X7DRAdUd7xv6873uzUZ" target="_blank" rel="noopener noreferrer">Buy Pro ($19)</a>
+          </div>
+        </div>
+
+        <div class="tool-card" style="border-color:#fde68a;">
+          <div>
+            <div class="tool-head">
+              <span class="tool-chip" style="background:#fef3c7;color:#b45309;">6 · CURSOR &amp; CLAUDE MCP</span>
+              <strong style="font-size:14px;color:#15803d;">MIT Free / Pro</strong>
+            </div>
+            <h3>Sweep MCP &amp; AI Skill</h3>
+            <p style="color:var(--muted);font-size:14px;">Zero-dependency local stdio MCP Server &amp; <code>SKILL.md</code> giving Cursor, Claude Code, Windsurf, and Antigravity clean web Markdown, card tables, and offline asset bundles.</p>
+          </div>
+          <div class="tool-links">
+            <a class="btn btn-primary" style="background:#d97706;border-color:#d97706;" href="mcp/index.html">Explore MCP &amp; Skill</a>
+            <a class="btn btn-secondary" href="https://github.com/AICoding-Max/sweep-mcp" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rowsweep-details" class="section">
+      <h2>RowSweep Flagship Highlights — Web Lists &amp; Tables to Spreadsheets</h2>
       <div class="grid">
         <div class="card">
           <h3>Smart Table &amp; Card Detection</h3>
@@ -58,49 +228,43 @@
     </section>
 
     <section id="pricing" class="section">
-      <h2>Simple, Honest Pricing <small style="font-size:14px;font-weight:600;color:#15803d;">· Launch Code: LAUNCH20 (20% OFF)</small></h2>
+      <h2>Simple, One-Time Lifetime Pricing <small style="font-size:14px;font-weight:600;color:#15803d;">· Launch Code: LAUNCH20 (20% OFF All Plans)</small></h2>
       <div class="pricing-grid">
         <div class="card">
-          <h3>Free</h3>
-          <div class="price">$0 <small>forever</small></div>
-          <ul>
-            <li>Auto-detect HTML tables and repeating card lists</li>
-            <li>Interactive preview &amp; column filtering</li>
-            <li>One-click highlight on page</li>
-            <li>Copy TSV for Excel / Google Sheets (unlimited)</li>
-            <li>UTF-8 BOM CSV download (up to 100 rows)</li>
-          </ul>
-          <div style="display:flex;flex-direction:column;gap:8px;">
-            <a class="btn btn-secondary" style="text-align:center;" href="https://chromewebstore.google.com/detail/cmdlbjhdohbnamihkakeofjcoajcpahl" target="_blank" rel="noopener noreferrer">Install on Chrome Store</a>
-            <a class="btn btn-secondary" style="text-align:center;" href="https://microsoftedge.microsoft.com/addons/detail/lnblcjfoimcbmajjjajichbnfjclaokb" target="_blank" rel="noopener noreferrer">Install on Edge Store</a>
-          </div>
-          <div style="margin-top:8px;font-size:12px;"><a href="downloads/rowsweep-extension-v0.1.0.zip" download style="color:#475569;">Offline package (.zip v0.1.1)</a></div>
-        </div>
-        <div class="card" style="border-color:#1d4ed8;">
-          <h3>RowSweep Pro</h3>
+          <h3>RowSweep Pro (Single Tool)</h3>
           <div class="price">$19 <small>one-time · lifetime</small></div>
           <ul>
-            <li>Everything in Free</li>
-            <li>Unlimited CSV row exports (UTF-8 BOM)</li>
+            <li>Unlimited UTF-8 BOM CSV &amp; Excel TSV exports</li>
             <li>Infinite-scroll &amp; lazy-load collector with deduplication</li>
-            <li>Manual visual card picker on any page</li>
-            <li>One-click Markdown table export</li>
+            <li>Manual visual card picker &amp; Markdown table export</li>
             <li>Instant license key on checkout (up to 3 devices)</li>
           </ul>
           <a class="btn btn-primary" href="https://www.creem.io/product/prod_7OxDYc93bfsaQf5l9AadbY" target="_blank" rel="noopener noreferrer">Buy RowSweep Pro ($19)</a>
+          <div style="margin-top:10px;font-size:12.5px;color:#475569;">Free tier available on <a href="https://chromewebstore.google.com/detail/cmdlbjhdohbnamihkakeofjcoajcpahl" target="_blank" rel="noopener noreferrer">Chrome Store</a> &amp; <a href="https://microsoftedge.microsoft.com/addons/detail/lnblcjfoimcbmajjjajichbnfjclaokb" target="_blank" rel="noopener noreferrer">Edge Store</a></div>
         </div>
-        <div class="card" style="border:2px solid #059669;background:linear-gradient(180deg,#ffffff 0%,#f0fdf4 100%);">
-          <h3>Sweep Suite Bundle <small style="font-size:12px;color:#059669;">★ SAVE $9</small></h3>
-          <div class="price">$29 <small><s style="color:#94a3b8;">$38</s> · both Pro tools</small></div>
+
+        <div class="card" style="border-color:#059669;">
+          <h3>Data + Markdown Duo <small style="font-size:12px;color:#059669;">SAVE $9</small></h3>
+          <div class="price">$29 <small><s style="color:#94a3b8;">$38</s> · 2 Pro extensions + MCP</small></div>
           <ul>
-            <li><strong>Unlocks BOTH RowSweep Pro + <a href="clipsweep/index.html">ClipSweep Pro</a></strong></li>
-            <li>Tables &amp; card grids → CSV, Excel TSV &amp; Markdown</li>
+            <li><strong>Unlocks RowSweep Pro + <a href="clipsweep/index.html">ClipSweep Pro</a> + <a href="mcp/index.html">Sweep MCP</a></strong></li>
+            <li>Tables &amp; card grids → CSV, Excel TSV &amp; JSON</li>
             <li>Webpages → Offline Markdown + local PNG/SVG ZIPs</li>
-            <li>Multi-tab LLM context bundle, WebP→PNG &amp; LaTeX</li>
             <li>One lifetime key · up to 6 device activations</li>
           </ul>
-          <a class="btn btn-primary" style="background:#059669;border-color:#059669;" href="https://www.creem.io/product/prod_4eBAeen6q2O4W9JV5yW2hR" target="_blank" rel="noopener noreferrer">Get All-in-One Bundle ($29)</a>
-          <div style="margin-top:8px;font-size:12.5px;"><a href="https://www.creem.io/product/prod_6sw3Ks7YMNd6xLkoSZPh1n" target="_blank" rel="noopener noreferrer" style="color:#4f46e5;font-weight:700;">★ Or get 5-in-1 Sweep Ultimate Suite ($49) →</a></div>
+          <a class="btn btn-primary" style="background:#059669;border-color:#059669;" href="https://www.creem.io/product/prod_4eBAeen6q2O4W9JV5yW2hR" target="_blank" rel="noopener noreferrer">Get 2-in-1 Duo Bundle ($29)</a>
+        </div>
+
+        <div class="card" style="border:2px solid #d97706;background:linear-gradient(180deg,#ffffff 0%,#fffbeb 100%);">
+          <h3>Sweep Ultimate 5-in-1 <small style="font-size:12px;color:#b45309;">★ SAVE $46</small></h3>
+          <div class="price">$49 <small><s style="color:#94a3b8;">$95</s> · all 5 extensions + MCP</small></div>
+          <ul>
+            <li><strong>Unlocks ALL 5 Pro Extensions + Sweep AI MCP Server</strong></li>
+            <li>RowSweep + ClipSweep + ChatSweep + SnapSweep + StyleSweep</li>
+            <li>Complete web data, Markdown, AI PDF, screenshot &amp; CSS toolkit</li>
+            <li>Pay once, own the full suite forever · zero subscriptions</li>
+          </ul>
+          <a class="btn btn-primary" style="background:#d97706;border-color:#d97706;" href="https://www.creem.io/product/prod_6sw3Ks7YMNd6xLkoSZPh1n" target="_blank" rel="noopener noreferrer">Get 5-in-1 Ultimate Suite ($49)</a>
         </div>
       </div>
     </section>
@@ -108,26 +272,27 @@
     <section class="section">
       <h2>Install &amp; Unlock in 60 Seconds</h2>
       <div class="card">
-        <p style="margin-bottom:10px;"><strong>1. Install Extension:</strong> Install in 1 click directly from the <a href="https://chromewebstore.google.com/detail/cmdlbjhdohbnamihkakeofjcoajcpahl" target="_blank" rel="noopener noreferrer">Chrome Web Store</a> or <a href="https://microsoftedge.microsoft.com/addons/detail/lnblcjfoimcbmajjjajichbnfjclaokb" target="_blank" rel="noopener noreferrer">Microsoft Edge Add-ons</a> official store (or download the offline <a href="downloads/rowsweep-extension-v0.1.0.zip" download>.zip v0.1.1</a>).</p>
-        <p><strong>2. Unlock Pro (Optional):</strong> After checkout, you immediately receive your lifetime license key on the confirmation screen and by email. Open the RowSweep popup, click <em>Upgrade Pro</em>, paste your key, and unlock instantly—no account or recurring subscription required.</p>
+        <p style="margin-bottom:10px;"><strong>1. Install Extension:</strong> Install RowSweep or ClipSweep in 1 click from the <a href="https://chromewebstore.google.com/detail/cmdlbjhdohbnamihkakeofjcoajcpahl" target="_blank" rel="noopener noreferrer">Chrome Web Store</a> or <a href="https://microsoftedge.microsoft.com/addons/detail/lnblcjfoimcbmajjjajichbnfjclaokb" target="_blank" rel="noopener noreferrer">Microsoft Edge Add-ons</a> store, or visit each tool page above (offline <a href="downloads/rowsweep-extension-v0.1.0.zip" download>RowSweep .zip</a> also available).</p>
+        <p><strong>2. Unlock Pro Instantly:</strong> After checkout on our <a href="https://www.creem.io/stores/rowsweep" target="_blank" rel="noopener noreferrer">official Creem store</a>, your lifetime license key appears immediately on screen and via email. Paste it into the extension popup (<em>Upgrade Pro</em>) to unlock permanently—zero account signup required.</p>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="container">
-      <div>&copy; 2026 RowSweep. Contact: <a href="mailto:zq15189325783@gmail.com">zq15189325783@gmail.com</a></div>
+      <div>&copy; 2026 RowSweep &amp; Sweep Suite. Contact: <a href="mailto:zq15189325783@gmail.com">zq15189325783@gmail.com</a></div>
       <div style="margin-top:8px;">
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
-        <a href="refund.html">Refund Policy</a>
+        <a href="index.html">RowSweep</a>
         <a href="clipsweep/index.html">ClipSweep</a>
-        <a href="snapsweep/index.html">SnapSweep</a>
         <a href="chatsweep/index.html">ChatSweep</a>
+        <a href="snapsweep/index.html">SnapSweep</a>
         <a href="stylesweep/index.html">StyleSweep</a>
         <a href="mcp/index.html">MCP &amp; AI Skill</a>
         <a href="https://www.creem.io/stores/rowsweep" target="_blank" rel="noopener noreferrer">Store</a>
         <a href="https://affiliates.creem.io/join/rowsweep" target="_blank" rel="noopener noreferrer">Affiliates (Earn 30%)</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="refund.html">Refunds</a>
       </div>
     </div>
   </footer>
