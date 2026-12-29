@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — ChatSweep</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="index.html">Chat<span>Sweep</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="refund.html">Refunds</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <article class="doc-card">
+      <h1>Privacy Policy for ChatSweep</h1>
+      <div class="meta">Effective Date: December 29, 2026</div>
+      <p>ChatSweep is engineered with a strict local-first, zero-backend architecture. We do not operate servers that collect, read, or store your AI prompts, chat transcripts, or exported documents.</p>
+      <h2>1. Data Collection &amp; 100% Local Processing</h2>
+      <ul>
+        <li>All conversation outline indexing, full-text filtering, slash prompt variable expansion, and PDF / Markdown / PNG rendering run <strong>100% locally</strong> inside your browser.</li>
+        <li>ChatSweep does <strong>not</strong> collect, transmit, sell, or log your AI conversations, browsing history, cookies, or exported files.</li>
+        <li>Your slash prompt templates, starred turn IDs, and Pro license key (if activated) are stored locally in <code>chrome.storage.local</code>. Offline keys (<code>CHS1.*</code>) verify locally using WebCrypto ECDSA P-256 without network requests; Creem checkout license keys perform a one-time activation request to Creem's client license endpoint (transmitting only the license key and generic product instance name, never chat data).</li>
+      </ul>
+      <h2>2. Permissions Used</h2>
+      <ul>
+        <li><code>storage</code>: Used solely to persist your local slash prompt templates, starred turn bookmarks, temporary local export preview data, and Pro activation status.</li>
+        <li><code>activeTab</code> &amp; <code>scripting</code>: Used strictly when you click the ChatSweep popup to invoke or refresh the outline sidebar on your currently active AI chat tab.</li>
+        <li>Supported AI chat host permissions: Used strictly to render the local floating outline TOC and slash prompt helper on ChatGPT, Claude, Gemini, DeepSeek, Kimi, and Doubao.</li>
+      </ul>
+      <h2>3. Payments</h2>
+      <p>Paid Pro upgrades are processed by our third-party Merchant of Record (Creem.io). ChatSweep never accesses or stores your payment card details.</p>
+      <h2>4. Contact</h2>
+      <p>For privacy questions or support, please contact <a href="mailto:zq15189325783@gmail.com">zq15189325783@gmail.com</a>.</p>
+    </article>
+  </main>
+  <footer>
+    <div class="container">
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="refund.html">Refund Policy</a>
+    </div>
+  </footer>
+</body>
+</html>
