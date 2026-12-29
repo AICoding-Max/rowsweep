@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sweep MCP &amp; AI Agent Skill — Local Web-to-Markdown, Table &amp; Offline Asset Extractor</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="index.html">Sweep<span>MCP</span></a>
+      <nav class="nav-links">
+        <a href="#tools">MCP Tools</a>
+        <a href="#setup">Quick Setup</a>
+        <a href="#pricing">Pro License</a>
+        <a href="../index.html">RowSweep</a>
+        <a href="../clipsweep/index.html">ClipSweep</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="pill">Zero npm Bloat · Standard MCP + SKILL.md · Works in Cursor, Claude Code &amp; Antigravity</div>
+      <h1>Give Your AI Coding Agent Clean Web Markdown, Card Tables &amp; Offline Asset Bundles</h1>
+      <p class="lead">
+        <strong>sweep-web-mcp</strong> brings the local-first extraction engines of RowSweep and ClipSweep straight into Cursor, Claude Code, Windsurf, Cline, and Antigravity—with zero 400MB browser downloads and zero cloud middleman.
+      </p>
+      <div class="cta-group">
+        <a class="btn btn-primary" href="https://github.com/AICoding-Max/sweep-mcp" target="_blank" rel="noopener noreferrer">Get Free on GitHub</a>
+        <a class="btn btn-secondary" href="https://www.creem.io/product/prod_34xfXlIsS3YhyWUdWowtHj" target="_blank" rel="noopener noreferrer">Unlock Pro Key — $19 Lifetime</a>
+        <a class="btn btn-secondary" style="border-color:#059669;color:#059669;" href="https://www.creem.io/product/prod_4eBAeen6q2O4W9JV5yW2hR" target="_blank" rel="noopener noreferrer">Full Suite Bundle — $29</a>
+      </div>
+    </section>
+
+    <section id="tools" class="section">
+      <h2>5 Purpose-Built Tools for AI Workflows</h2>
+      <div class="grid">
+        <div class="card">
+          <h3><code>sweep_clip_markdown</code></h3>
+          <p>Strips ads and nav clutter into LLM-ready GFM Markdown with fenced code blocks, tables, LaTeX math, YAML frontmatter, and live token estimation.</p>
+        </div>
+        <div class="card">
+          <h3><code>sweep_extract_tables</code></h3>
+          <p>Auto-detects both classic HTML <code>&lt;table&gt;</code> elements and modern repeating <code>div</code>/<code>li</code> product or directory card grids into CSV, JSON, or Markdown.</p>
+        </div>
+        <div class="card">
+          <h3><code>sweep_batch_archive</code> (Pro)</h3>
+          <p>Merges multiple URLs into one LLM context file, downloads images into local <code>./assets/</code> with rewritten relative links, and builds a self-contained <code>.zip</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="setup" class="section">
+      <h2>Install in 30 Seconds (Zero Dependencies)</h2>
+      <div class="card">
+        <p style="margin-bottom:10px;"><strong>1. Clone repository (Node.js 18+ built-in modules only — no <code>npm install</code> needed):</strong></p>
+        <pre style="background:#0f172a;color:#f8fafc;padding:14px 16px;border-radius:8px;overflow-x:auto;font-size:13.5px;"><code>git clone https://github.com/AICoding-Max/sweep-mcp.git</code></pre>
+        <p style="margin:14px 0 10px;"><strong>2. Add to Cursor / Claude Desktop / Claude Code / Windsurf / Antigravity <code>mcp.json</code>:</strong></p>
+        <pre style="background:#0f172a;color:#f8fafc;padding:14px 16px;border-radius:8px;overflow-x:auto;font-size:13.5px;"><code>{
+  "mcpServers": {
+    "sweep-web": {
+      "command": "node",
+      "args": ["/absolute/path/to/sweep-mcp/bin/sweep-mcp.mjs"],
+      "env": {
+        "SWEEP_LICENSE_KEY": "OPTIONAL_PRO_KEY"
+      }
+    }
+  }
+}</code></pre>
+        <p style="margin-top:12px;"><strong>Dynamic SPA Pages:</strong> Pass <code>renderJs: true</code> on client-rendered React/Next.js pages—Sweep automatically reuses your local Chrome or Edge in isolated headless mode.</p>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <h2>One License Key Across MCP, CLI Skill &amp; Browser Extensions <small style="font-size:14px;font-weight:600;color:#15803d;">· Launch Code: LAUNCH20 (20% OFF)</small></h2>
+      <div class="pricing-grid">
+        <div class="card">
+          <h3>MCP Free</h3>
+          <div class="price">$0 <small>MIT open source</small></div>
+          <ul>
+            <li>Single-page clean GFM Markdown + token counter</li>
+            <li>HTML table &amp; card grid extraction (up to 50 rows)</li>
+            <li>High-res image &amp; inline SVG sniffer (up to 10 items)</li>
+            <li>Works as stdio MCP server &amp; standalone <code>SKILL.md</code> CLI</li>
+          </ul>
+          <a class="btn btn-secondary" href="https://github.com/AICoding-Max/sweep-mcp" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+        <div class="card" style="border-color:#1d4ed8;">
+          <h3>Sweep MCP + ClipSweep Pro</h3>
+          <div class="price">$19 <small>one-time · lifetime</small></div>
+          <ul>
+            <li><strong>Unlocks Sweep MCP Pro + ClipSweep Chrome/Edge Pro</strong></li>
+            <li>Multi-URL batch context merge (<code>sweep_batch_archive</code>)</li>
+            <li>Offline <code>./assets/</code> anti-broken-image download &amp; ZIP bundle</li>
+            <li>Unlimited table/card rows &amp; unlimited SVG/image sniffing</li>
+            <li>Instant license key on checkout (up to 3 devices)</li>
+          </ul>
+          <a class="btn btn-primary" href="https://www.creem.io/product/prod_34xfXlIsS3YhyWUdWowtHj" target="_blank" rel="noopener noreferrer">Buy Pro License ($19)</a>
+        </div>
+        <div class="card" style="border:2px solid #059669;background:linear-gradient(180deg,#ffffff 0%,#f0fdf4 100%);">
+          <h3>Sweep Full Suite <small style="font-size:12px;color:#059669;">★ BEST VALUE</small></h3>
+          <div class="price">$29 <small><s style="color:#94a3b8;">$38</s> · all 3 Pro tools</small></div>
+          <ul>
+            <li><strong>Unlocks Sweep MCP Pro + RowSweep Pro + ClipSweep Pro</strong></li>
+            <li>Full AI Agent MCP &amp; CLI Skill unlimited batch extraction</li>
+            <li>Both official Chrome &amp; Edge browser extensions unlocked</li>
+            <li>Infinite-scroll collector, WebP→PNG &amp; offline ZIP vaults</li>
+            <li>One lifetime key · up to 6 device activations</li>
+          </ul>
+          <a class="btn btn-primary" style="background:#059669;border-color:#059669;" href="https://www.creem.io/product/prod_4eBAeen6q2O4W9JV5yW2hR" target="_blank" rel="noopener noreferrer">Get Full Suite Bundle ($29)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>&copy; 2026 RowSweep &amp; ClipSweep. Contact: <a href="mailto:zq15189325783@gmail.com">zq15189325783@gmail.com</a></div>
+      <div style="margin-top:8px;">
+        <a href="../index.html">RowSweep</a>
+        <a href="../clipsweep/index.html">ClipSweep</a>
+        <a href="../privacy.html">Privacy Policy</a>
+        <a href="../terms.html">Terms of Service</a>
+        <a href="../refund.html">Refund Policy</a>
+        <a href="https://www.creem.io/stores/rowsweep" target="_blank" rel="noopener noreferrer">Store</a>
+        <a href="https://affiliates.creem.io/join/rowsweep" target="_blank" rel="noopener noreferrer">Affiliates (Earn 30%)</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
